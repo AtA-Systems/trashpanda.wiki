@@ -7,7 +7,7 @@ reasoning core and independently trained decoders exchange latent tensors, so
 that we can replace, extend or scale one component without retraining the rest?
 What capabilities survive that separation, and what does it cost?
 
-[Design rationale](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) · **Under review: [12, interface fidelity](https://github.com/AtA-Systems/trashpanda/discussions/86).** [Why this comes before 10E](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008).
+[Experiment 12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) is complete. **Proposed next: 12B, field and slot fidelity before scaling.** [Journal 010](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-010) explains what remains unresolved.
 The sequence below is a proposal, not a compute authorization or a release schedule.
 
 ## Milestones
@@ -25,7 +25,7 @@ are supporting studies. Their controlled results do not substitute for M2.
 
 | ID | Question | What would inform the next decision? |
 |---|---|---|
-| 12 · M2 | Where does the language pipeline lose information? | Compare structured and learned inputs with the **same** core and decoder. Vary output interfaces separately. Balance task, depth and paraphrase on fresh worlds. [Related diagnostic #81](https://github.com/AtA-Systems/trashpanda/issues/81). |
+| 12B · M2 | Which task fields survive the input interface? | [Experiment 12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) found a large gap. Check field recovery, slot substitutions and shortcuts on fresh worlds before choosing a remedy. |
 | 13 · M2 | Can the assembled system understand and generate language across tasks? | One shared core, actual generated answers and independently swapped modules. Evaluate unfamiliar wording and combinations, not just familiar labels. |
 | 14 · M2 | What changes relative to joint training and a monolithic transformer? | Same tasks and data; compare models with equivalent tool access. Separate parameter-matched and compute-matched comparisons. Account for intermediate supervision and all component training. |
 | 15 · M3 | Can a new language inherit existing capabilities? | Freeze the core. Withhold target-language task demonstrations from the new interfaces. Test transfer and original-language retention; compare incremental work with monolithic adaptation. |
