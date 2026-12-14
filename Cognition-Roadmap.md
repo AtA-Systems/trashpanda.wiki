@@ -7,7 +7,7 @@ reasoning core and independently trained decoders exchange latent tensors, so
 that we can replace, extend or scale one component without retraining the rest?
 What capabilities survive that separation, and what does it cost?
 
-[12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012), [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B), [13A](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A), [13B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B) and [13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) are complete. **Proposed next: 13C2, test input and output width independently.** [Journal 014](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) explains why.
+[12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012), [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B), [13A](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A), [13B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B), [13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) and [13C2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2) are complete. **Proposed next: 13C3, a bounded training-duration and data-coverage check.** [Journal 015](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015) explains why.
 The sequence below is a proposal, not a compute authorization or a release schedule.
 
 ## Milestones
@@ -25,7 +25,7 @@ are supporting studies. Their controlled results do not substitute for M2.
 
 | ID | Question | What would inform the next decision? |
 |---|---|---|
-| 13C2–D · M2 | Can the assembled system understand and generate language across tasks? | 13C2: isolate input and output width at fixed core capacity. 13D: reintroduce independent language interfaces with a shared core and generated answers. [Decision](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014). |
+| 13C3–D · M2 | Can the assembled system understand and generate language across tasks? | Provisional: 13C3 training sufficiency; 13C4 query-conditioned recurrence if warranted; 13C5 multi-task controls. Return to independent language interfaces in 13D. [Decision](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015). |
 | 14 · M2 | What changes relative to joint training and a monolithic transformer? | Same tasks and data; compare models with equivalent tool access. Separate parameter-matched and compute-matched comparisons. Account for intermediate supervision and all component training. |
 | 15 · M3 | Can a new language inherit existing capabilities? | Freeze the core. Withhold target-language task demonstrations from the new interfaces. Test transfer and original-language retention; compare incremental work with monolithic adaptation. |
 | 16 · M3 | Can individual components scale independently? | Vary one component at a time. Map effects on task quality, latency, memory, data needs and retraining scope. |

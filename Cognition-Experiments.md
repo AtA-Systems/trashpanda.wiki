@@ -32,3 +32,5 @@ The [M1 prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Res
 **COG-EXP-013B · Complete:** [Experiment 13B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B) — Query roles, state readout and parameter counts · [Journal 013](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) · [#92](https://github.com/AtA-Systems/trashpanda/issues/92).
 
 **COG-EXP-013C · Complete:** [Experiment 13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) — Core width versus training duration · [Journal 014](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) · [#93](https://github.com/AtA-Systems/trashpanda/issues/93).
+
+**COG-EXP-013C2 · Complete:** [Experiment 13C2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2) — Native input and output width · [Journal 015](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015) · [#94](https://github.com/AtA-Systems/trashpanda/issues/94).
