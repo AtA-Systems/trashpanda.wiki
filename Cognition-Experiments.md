@@ -24,3 +24,5 @@ The [M1 prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Res
 ## Milestone 2
 
 **COG-EXP-012 · Complete:** [Experiment 12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) — Language interface fidelity · [Design](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) · [Journal 010](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-010) · [#81](https://github.com/AtA-Systems/trashpanda/issues/81).
+
+**COG-EXP-012B · Complete:** [Experiment 12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B) — Field recovery, slot substitution and query sensitivity · [Journal 011](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011) · [#90](https://github.com/AtA-Systems/trashpanda/issues/90).

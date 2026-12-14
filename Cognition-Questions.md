@@ -16,7 +16,7 @@
 | COG-RQ-002 | Can the core reason independently of the language? | [7–9](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) isolate processing on supplied structures. Test natural language with multiple tasks and one shared core in 13. |
 | COG-RQ-003 | Can we replace modules without retraining their partners? | [Swaps](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) worked under controlled conditions. Recheck full generated answers after independent replacements, not just class labels. |
 | COG-RQ-004 | Can the core decide how long to run? | [10B–10C](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) demonstrated stopping on bounded tasks. Reprioritize [#82](https://github.com/AtA-Systems/trashpanda/issues/82) as a priority if extra steps help integrated quality. |
-| COG-RQ-006 | How much meaning is lost at each language boundary? | [Experiment 12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012): large input-path gaps persist after controlling for wording and depth. Test field content, binding and frozen-core compatibility next; see [Journal 010](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-010). |
+| COG-RQ-006 | How much meaning is lost at each language boundary? | [12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) found an input gap. [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B) found broken facts and weak query sensitivity even with structured input. Test separate fact/query roles and compatibility in [13](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011). |
 
 ## Deferred — review at the next milestone transition
 
