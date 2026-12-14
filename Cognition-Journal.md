@@ -19,5 +19,6 @@ The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reco
 | [011 · The right destination for the wrong question](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011) | Why 13 needs paired questions as well as accurate facts. |
 | [012 · Lookup is not traversal](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012) | What better training examples solved, and why test the query representation next. |
 | [013 · Is the core too small?](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) | Separating query roles, state readout, training duration and capacity. |
+| [014 · What can a wider interface actually change?](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) | What changed with core width and how to separate the two interface boundaries. |
 
 [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
