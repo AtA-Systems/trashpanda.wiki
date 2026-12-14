@@ -6,7 +6,7 @@ Start with a question, not a backlog. This Wiki records why the project took a d
 
 | I want to… | Start here |
 |---|---|
-| Understand how to contribute | [Research workflow](https://github.com/AtA-Systems/trashpanda/wiki/Research-Workflow) · [Discussion guide](https://github.com/AtA-Systems/trashpanda/discussions/85) |
+| Understand how to contribute | [Contributor guide](https://github.com/AtA-Systems/trashpanda/blob/main/CONTRIBUTING.md) · [Research workflow](https://github.com/AtA-Systems/trashpanda/wiki/Research-Workflow) · [Discussion guide](https://github.com/AtA-Systems/trashpanda/discussions/85) |
 | Follow an investigation over time | [Modular cognition journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) |
 | Find an unanswered or deferred idea | [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Cross-programme questions](https://github.com/AtA-Systems/trashpanda/wiki/Research-Connections) |
 | See what is planned and why | [Cognition roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Milestones](https://github.com/AtA-Systems/trashpanda/milestones?state=all) |

@@ -35,3 +35,5 @@ Follows or supersedes: … · Question IDs: … · Discussion or issue: …
 Choose **unexplored**, **proposed**, **active**, **partially answered**, **deferred**, **answered within scope** or **retired**. Keep the ID and explanation even for a rejected direction. A closed issue is not an answer by itself.
 
 The Wiki has a [separate Git history](https://github.com/AtA-Systems/trashpanda/wiki/_history). Clone it with `git clone https://github.com/AtA-Systems/trashpanda.wiki.git`. Key decisions made in Discussions should be summarized here: a Wiki clone does not contain Discussion threads.
+
+[Project contribution guidelines](https://github.com/AtA-Systems/trashpanda/blob/main/CONTRIBUTING.md) · [Research issue template](https://github.com/AtA-Systems/trashpanda/issues/new?template=research.md)
