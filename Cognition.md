@@ -1,0 +1,17 @@
+# Modular cognition
+
+**Original question.** Can we separate the language a system understands and speaks from the capability that solves a task? The [original architecture](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-001) included external memory and adaptive depth. The [current investigation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008) focuses on replaceability and capability transfer without requiring persistent memory.
+
+```text
+Text → language encoder → latent input slots → shared recurrent core
+     → latent answer slots → language decoder → text
+```
+
+Tokenization belongs inside the language components. Slots are numeric tensors with masks. Interchangeability requires shared meaning, not just matching shapes. Replacing a component means keeping its partners fixed and measuring what changes. See the [wire specification](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/docs/implementation/cognition.md). This is distinct from the monolithic Qwen3 recipe called `cognitive-core`.
+
+**Working hypothesis.** We can train components against agreed interfaces, swap or scale them separately, and characterize the capability that survives. Quality, data requirements, operating cost and extensibility carry different weight in different deployments. No single score settles the question.
+
+- [Milestone 1](https://github.com/AtA-Systems/trashpanda/milestone/1) **complete**: bilingual prototype and comparative evidence, not a declaration of superiority. [Integration PR #79](https://github.com/AtA-Systems/trashpanda/pull/79) remains a separate decision.
+- [Milestone 2](https://github.com/AtA-Systems/trashpanda/milestone/2) **open**: integrated language proof of concept. Begin with [interface fidelity](https://github.com/AtA-Systems/trashpanda/discussions/86).
+
+[Roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Questions](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Experiments](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments) · [Epic #69](https://github.com/AtA-Systems/trashpanda/issues/69)

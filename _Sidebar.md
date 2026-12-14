@@ -1,0 +1,13 @@
+**[Trashpanda research](https://github.com/AtA-Systems/trashpanda/wiki/Home)**
+
+- [How to contribute](https://github.com/AtA-Systems/trashpanda/wiki/Research-Workflow)
+- [Connections and references](https://github.com/AtA-Systems/trashpanda/wiki/Research-Connections)
+- [Discussions](https://github.com/AtA-Systems/trashpanda/discussions)
+
+**[Modular cognition](https://github.com/AtA-Systems/trashpanda/wiki/Cognition)**
+
+- [Roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
+- [Journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal)
+- [Open and deferred questions](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions)
+- [Experiments](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments)
+- [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69)

@@ -1,0 +1,18 @@
+# Cognition journal
+
+Can we change the language a system speaks without retraining the part that solves the problem? This journal follows how the evidence changed that question.
+
+All eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reconstruct the investigation from saved evidence, not contemporaneous predictions. Entry 008 records a proposed direction. Journal numbers follow the argument; experiment numbers identify studies. In particular, 11 ran alongside 7–10, before 10B–10D.
+
+| Entry | Turning point |
+|---|---|
+| [001 · The original hypothesis](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-001) | What would count as independent training? |
+| [002 · The bilingual prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) | The comparison changed when retrieval entered the picture. |
+| [003 · Replacing parts · 1–4](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) | A compatible replacement can still introduce errors. |
+| [004 · Sharing meaning · 5–6](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-004) | How much of a dictionary must partners share? |
+| [005 · Where is the reasoning? · 7–9 and 11](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) | What did the core learn, and what did the loop supply? |
+| [006 · From instructions to goals · 10–10C](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) | Calling a tool, stopping and choosing a plan are different tests. |
+| [007 · Predicting consequences · 10D](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007) | Looking ahead prevented loops but sometimes blocked good moves. |
+| [008 · Return to the integrated proof of concept](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008) | Why propose 12–16 and defer 10E? |
+
+[Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/README.md)

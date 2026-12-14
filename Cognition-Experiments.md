@@ -1,0 +1,24 @@
+# Cognition experiment catalogue
+
+[Reproducible evidence index](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/README.md) · [Journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions)
+
+The [M1 prototype](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/milestone-1/README.md) and [causal language model comparison](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/comparison/RESULTS.md) preceded these supplementary experiments. These links pin the publication revision; individual reports identify their own frozen sources and data.
+
+| ID and report | Question tested | Interpretation |
+|---|---|---|
+| [COG-EXP-001](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/interchangeable-bits/RESULTS.md) | Replacing one component at a time | [Journal 003](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) |
+| [COG-EXP-002](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/swaps/architecture/RESULTS.md) | Swapping architectures | [Journal 003](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) |
+| [COG-EXP-003](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/swaps/core/RESULTS.md) | Replacing the reasoning core | [Journal 003](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) |
+| [COG-EXP-004](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/swaps/composition/RESULTS.md) | Generalizing to unfamiliar attribute combinations | [Journal 003](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-003) |
+| [COG-EXP-005](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/swaps/learned/RESULTS.md) | Learned dictionaries and explicit alignment | [Journal 004](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-004) |
+| [COG-EXP-006](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/swaps/transfer/RESULTS.md) | Translating meanings never paired during alignment | [Journal 004](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-004) |
+| [COG-EXP-007](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/isolation/RESULTS.md) | Isolating multi-step reasoning | [Journal 005](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) |
+| [COG-EXP-008](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/modalities/RESULTS.md) | Swapping input and output modalities | [Journal 005](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) |
+| [COG-EXP-009](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/upgrade/RESULTS.md) | Upgrading only the core | [Journal 005](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) |
+| [COG-EXP-010](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/tools/RESULTS.md) | Two-step tool calling | [Journal 006](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) |
+| [COG-EXP-010B](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/autonomy/RESULTS.md) | Learned stopping and tool routing | [Journal 006](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) |
+| [COG-EXP-010C](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/planning/RESULTS.md) | Goal-directed tool selection | [Journal 006](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) |
+| [COG-EXP-010D](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/lookahead/RESULTS.md) | Predicting consequences before acting | [Journal 007](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007) |
+| [COG-EXP-011](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/monolith/RESULTS.md) | Separate versus end-to-end training | [Journal 005](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) |
+
+**Next proposal:** [COG-EXP-012 · Interface fidelity](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/docs/experiments/cognition-interface-fidelity.md). No training is authorized by this proposal.
