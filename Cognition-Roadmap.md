@@ -7,7 +7,7 @@ reasoning core and independently trained decoders exchange latent tensors, so
 that we can replace, extend or scale one component without retraining the rest?
 What capabilities survive that separation, and what does it cost?
 
-[Experiment 12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) and [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B) are complete. **Proposed next: 13, integrated language reasoning with separate fact and query checks.** [Journal 011](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011) explains why.
+[12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012), [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B) and [13A](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A) are complete. **Proposed next: 13B, separate the query from the facts.** [Journal 012](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012) explains the controls.
 The sequence below is a proposal, not a compute authorization or a release schedule.
 
 ## Milestones
@@ -25,7 +25,7 @@ are supporting studies. Their controlled results do not substitute for M2.
 
 | ID | Question | What would inform the next decision? |
 |---|---|---|
-| 13 · M2 | Can the assembled system understand and generate language across tasks? | One shared core, actual generated answers and independently swapped modules. Measure intact facts and paired question changes on both structured and language inputs; see [Journal 011](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-011). |
+| 13B–D · M2 | Can the assembled system understand and generate language across tasks? | 13B: compare separate query and fact roles. 13C: test recurrent use of the query and working state. 13D: reintroduce independent language interfaces with a shared core and generated answers. [Decision](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012). |
 | 14 · M2 | What changes relative to joint training and a monolithic transformer? | Same tasks and data; compare models with equivalent tool access. Separate parameter-matched and compute-matched comparisons. Account for intermediate supervision and all component training. |
 | 15 · M3 | Can a new language inherit existing capabilities? | Freeze the core. Withhold target-language task demonstrations from the new interfaces. Test transfer and original-language retention; compare incremental work with monolithic adaptation. |
 | 16 · M3 | Can individual components scale independently? | Vary one component at a time. Map effects on task quality, latency, memory, data needs and retraining scope. |
