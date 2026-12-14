@@ -11,7 +11,7 @@ Tokenization belongs inside the language components. Slots are numeric tensors w
 
 **Working hypothesis.** We can train components against agreed interfaces, swap or scale them separately, and characterize the capability that survives. Quality, data requirements, operating cost and extensibility carry different weight in different deployments. No single score settles the question.
 
-- [Milestone 1](https://github.com/AtA-Systems/trashpanda/milestone/1) **complete**: bilingual prototype and comparative evidence, not a declaration of superiority. [Integration PR #79](https://github.com/AtA-Systems/trashpanda/pull/79) remains a separate decision.
+- [Milestone 1](https://github.com/AtA-Systems/trashpanda/milestone/1) **complete**: bilingual prototype and comparative evidence, not a declaration of superiority. [Integration PR #79](https://github.com/AtA-Systems/trashpanda/pull/79) merged into `main` after the research milestone closed.
 - [Milestone 2](https://github.com/AtA-Systems/trashpanda/milestone/2) **open**: integrated language proof of concept. Begin with [interface fidelity](https://github.com/AtA-Systems/trashpanda/discussions/86).
 
 [Roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Questions](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Experiments](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments) · [Epic #69](https://github.com/AtA-Systems/trashpanda/issues/69)

@@ -21,4 +21,4 @@ The [M1 prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Res
 | [COG-EXP-010D](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010D) | Predicting consequences before acting | [Journal 007](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007) |
 | [COG-EXP-011](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-011) | Separate versus end-to-end training | [Journal 005](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-005) |
 
-**Next proposal:** [COG-EXP-012 · Interface fidelity](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/docs/experiments/cognition-interface-fidelity.md). No training is authorized by this proposal.
+**Under review:** [COG-EXP-012 · Interface fidelity](https://github.com/AtA-Systems/trashpanda-research/blob/bb778411851ab6195242713de6154e688cd36873/docs/experiments/cognition-interface-fidelity.md) · [Rationale](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) · [#81](https://github.com/AtA-Systems/trashpanda/issues/81). No results yet.

@@ -6,7 +6,7 @@
 
 | ID | Question | Evidence and next test |
 |---|---|---|
-| COG-RQ-006 | How much meaning is lost at each language boundary? | [M1](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) revealed a gap but not its cause. [12 proposal](https://github.com/AtA-Systems/trashpanda/discussions/86): hold partners fixed and separate wording, depth, masks and output effects. [#81](https://github.com/AtA-Systems/trashpanda/issues/81) |
+| COG-RQ-006 | How much meaning is lost at each language boundary? | [M1](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) revealed a gap but not its cause. [12 design rationale](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) · [discussion](https://github.com/AtA-Systems/trashpanda/discussions/86): hold partners fixed and separate wording, depth, masks and output effects. [#81](https://github.com/AtA-Systems/trashpanda/issues/81) |
 | COG-RQ-013 | How do separate training, joint training and a monolithic model compare on generated multi-task answers? | The [original comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) mixed tasks and memory access. [13–14](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) need matched information and cost reporting. |
 
 ## Partially answered

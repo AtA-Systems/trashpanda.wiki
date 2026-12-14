@@ -2,7 +2,7 @@
 
 Can we change the language a system speaks without retraining the part that solves the problem? This journal follows how the evidence changed that question.
 
-All eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reconstruct the investigation from saved evidence, not contemporaneous predictions. Entry 008 records a proposed direction. Journal numbers follow the argument; experiment numbers identify studies. In particular, 11 ran alongside 7–10, before 10B–10D.
+The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reconstruct the investigation from saved evidence, not contemporaneous predictions. Entry 008 records a proposed direction. Journal numbers follow the argument; experiment numbers identify studies. In particular, 11 ran alongside 7–10, before 10B–10D.
 
 | Entry | Turning point |
 |---|---|
@@ -14,5 +14,6 @@ All eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reconstruc
 | [006 · From instructions to goals · 10–10C](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-006) | Calling a tool, stopping and choosing a plan are different tests. |
 | [007 · Predicting consequences · 10D](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007) | Looking ahead prevented loops but sometimes blocked good moves. |
 | [008 · Return to the integrated proof of concept](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008) | Why propose 12–16 and defer 10E? |
+| [009 · Depth and wording](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) | How can we test interface fidelity on genuinely new worlds? |
 
-[Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
+[Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)

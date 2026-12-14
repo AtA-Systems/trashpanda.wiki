@@ -11,4 +11,4 @@
 - [Open and deferred questions](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions)
 - [Experiments](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments)
 - [Protocols and evidence](https://github.com/AtA-Systems/trashpanda-research)
-- [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69)
+- [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69)

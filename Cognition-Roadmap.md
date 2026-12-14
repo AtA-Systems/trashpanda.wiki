@@ -1,13 +1,13 @@
 # Modular cognition — current research roadmap
 
-[Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Experiment reports](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69)
+[Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Experiment reports](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69)
 
 **Working hypothesis.** Can independently trained language encoders, a shared
 reasoning core and independently trained decoders exchange latent tensors, so
 that we can replace, extend or scale one component without retraining the rest?
 What capabilities survive that separation, and what does it cost?
 
-**Next proposed study: [12, interface fidelity](https://github.com/AtA-Systems/trashpanda/discussions/86).** [Why this comes before 10E](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008).
+[Design rationale](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-009) · **Under review: [12, interface fidelity](https://github.com/AtA-Systems/trashpanda/discussions/86).** [Why this comes before 10E](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008).
 The sequence below is a proposal, not a compute authorization or a release schedule.
 
 ## Milestones
