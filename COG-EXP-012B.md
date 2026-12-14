@@ -18,6 +18,8 @@ We added one extra edge at the last decision. In a convergent graph both labels 
 
 These are 96 graphs × 3 checkpoints × 2 wordings, not 576 independent graphs. Structured input is repeated across wordings. In a post-hoc count, 486 of 576 structured pairs returned the same one of the two valid destinations twice. Such behavior scores one correct answer per pair without discriminating the questions. This is consistent with an endpoint shortcut, not proof of the specific algorithm used.
 
+**Post-hoc calibration check.** Counting each graph once per checkpoint rather than twice for identical structured inputs leaves 288 pairs. Both questions had every field recovered in 287 of them. Within those 287, the system gave the same answer 264 times and got both right only 10 times (5, 3 and 2 by seed). This rules out the few reference readout errors as an explanation for the pattern. It does not localize the downstream failure to one module.
+
 ## Where the facts break
 
 The structured projection reproduced all active fields in 3,452/3,456 presentations; English in 515 and Spanish in 499. All groups passed the 95% ordered-fact calibration criterion. No decoder exhausted its budget.
