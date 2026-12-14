@@ -10,7 +10,7 @@ Start with a question, not a backlog. This Wiki records why the project took a d
 | Follow an investigation over time | [Modular cognition journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) |
 | Find an unanswered or deferred idea | [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Cross-programme questions](https://github.com/AtA-Systems/trashpanda/wiki/Research-Connections) |
 | See what is planned and why | [Cognition roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Milestones](https://github.com/AtA-Systems/trashpanda/milestones?state=all) |
-| Inspect the actual measurements | [Experiment catalogue](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments) |
+| Read findings and inspect measurements | [Experiment catalogue](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments) · [Research repository](https://github.com/AtA-Systems/trashpanda-research) |
 
 ### Programmes
 

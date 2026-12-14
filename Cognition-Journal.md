@@ -15,4 +15,4 @@ All eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reconstruc
 | [007 · Predicting consequences · 10D](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-007) | Looking ahead prevented loops but sometimes blocked good moves. |
 | [008 · Return to the integrated proof of concept](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-008) | Why propose 12–16 and defer 10E? |
 
-[Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/README.md)
+[Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)

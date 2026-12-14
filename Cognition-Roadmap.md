@@ -1,6 +1,6 @@
 # Modular cognition — current research roadmap
 
-[Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Experiment reports](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/README.md) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69)
+[Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal) · [Experiment reports](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md) · [Tracking issue #69](https://github.com/AtA-Systems/trashpanda/issues/69)
 
 **Working hypothesis.** Can independently trained language encoders, a shared
 reasoning core and independently trained decoders exchange latent tensors, so
@@ -14,7 +14,7 @@ The sequence below is a proposal, not a compute authorization or a release sched
 
 | Milestone | Status | Evidence or question |
 |---|---|---|
-| [COG-MS-001 · Functioning prototype](https://github.com/AtA-Systems/trashpanda/milestone/1) | Complete | [Bilingual prototype](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/milestone-1/README.md) and [causal-LM comparison](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/comparison/RESULTS.md). A working pipeline, not a general performance claim. |
+| [COG-MS-001 · Functioning prototype](https://github.com/AtA-Systems/trashpanda/milestone/1) | Complete | [Bilingual prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results) and [causal-LM comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Comparison). A working pipeline, not a general performance claim. |
 | [COG-MS-002 · Integrated language proof of concept](https://github.com/AtA-Systems/trashpanda/milestone/2) | Open | Can one shared core solve multiple tasks through learned language interfaces and retain its capabilities after component swaps? |
 | COG-MS-003 · Independent extension and scaling | Proposed, contingent on M2 | Which capabilities transfer to a new interface? How do quality and resource use change when one component grows or shrinks? |
 

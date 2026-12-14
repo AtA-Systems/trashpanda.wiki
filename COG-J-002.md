@@ -2,9 +2,9 @@
 
 Recorded: 2026-12-14 UTC · Retrospective reconstruction
 
-[Milestone 1](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/milestone-1/README.md) connected controlled English and Spanish inputs and outputs through one recurrent core. Across three training seeds and four language directions, semantic accuracy averaged **66.56%** within the training depth range and **55.60%** on the full test. The first figure missed the original 80% target. That target was a provisional guess without a measured baseline; the milestone was a functioning prototype.
+[Milestone 1](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results) connected controlled English and Spanish inputs and outputs through one recurrent core. Across three training seeds and four language directions, semantic accuracy averaged **66.56%** within the training depth range and **55.60%** on the full test. The first figure missed the original 80% target. That target was a provisional guess without a measured baseline; the milestone was a functioning prototype.
 
-The [full-test comparison](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/comparison/RESULTS.md) put the prototype between two separately trained versions of a small causal language model:
+The [full-test comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Comparison) put the prototype between two separately trained versions of a small causal language model:
 
 | System | Semantic accuracy |
 |---|---:|

@@ -2,7 +2,7 @@
 
 Recorded: 2026-12-14 UTC · Retrospective reconstruction · Experiment 10D
 
-At `(20,20)`, swapping the coordinates does nothing. Predicting one move can catch that. But after moving to `(20,21)`, a swap looks productive until the next swap takes you straight back. That distinction mattered in a [recorded 10D case](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/reasoning/lookahead/RESULTS.md): one-step lookahead timed out; two steps reached `(17,22)` in five calls.
+At `(20,20)`, swapping the coordinates does nothing. Predicting one move can catch that. But after moving to `(20,21)`, a swap looks productive until the next swap takes you straight back. That distinction mattered in a [recorded 10D case](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010D): one-step lookahead timed out; two steps reached `(17,22)` in five calls.
 
 We kept the 10C policies frozen. A separate network learned to predict tool returns. **We supplied the decision rule:** reject a move predicted to leave the state unchanged or, in two-step mode, to lead the policy back to the starting state on its next move.
 

@@ -4,7 +4,7 @@ Recorded: 2026-12-14 UTC · Research direction · Proposed studies, not authoriz
 
 **Propose 12 next. Defer 10E.** Better control might prevent more loops, but it won't tell us whether someone asking a question in ordinary words can reach the capabilities we measured through structured inputs. Going straight to a larger model comparison could reveal a gap without telling us where it arose.
 
-In [M1](https://github.com/AtA-Systems/trashpanda/blob/32d2e84a354509e7e927a7038fe764b5eb3d11b0/reports/cognition/milestone-1/README.md), English answer accuracy rose from 55.75% with learned English input to 73.25% with structured input. The scaffold supplied extra information about structure, and some unfamiliar wording coincided with greater depth. We can't blame the encoder alone.
+In [M1](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results), English answer accuracy rose from 55.75% with learned English input to 73.25% with structured input. The scaffold supplied extra information about structure, and some unfamiliar wording coincided with greater depth. We can't blame the encoder alone.
 
 ## Proposed sequence
 
