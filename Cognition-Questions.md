@@ -6,7 +6,7 @@
 
 | ID | Question | Evidence and next test |
 |---|---|---|
-| COG-RQ-013 | How do separate training, joint training and a monolithic model compare on generated multi-task answers? | The [original comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) mixed tasks and memory access. [Experiment 14](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014) requires matched information and cost reporting, separating replacement costs. |
+| COG-RQ-013 | How do separate training, joint training and a monolithic model compare on generated multi-task answers? | The [original comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) mixed tasks and memory access. [Experiment 14](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014) proposes a shared structured start for separate versus joint training, plus an answer-only modular versus monolithic contrast. Match compute and exposure separately. [Journal 022](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-022). |
 
 ## Partially answered
 
