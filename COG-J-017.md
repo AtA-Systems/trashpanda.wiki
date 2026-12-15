@@ -1,5 +1,7 @@
 # Journal 017 · Can language interfaces preserve a frozen core’s capabilities?
 
+> **Revision:** [Latest 13D design and next-session checklist](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) · [Why the proposal changed](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-018). The original proposal follows.
+
 2026-12-15 UTC · Proposal only · COG-EXP-013D · COG-MS-002 · COG-RQ-002, COG-RQ-003, COG-RQ-006 · [Follows 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) · [Discuss](https://github.com/AtA-Systems/trashpanda/discussions/96)
 
 **Decision.** Can we advance to independent replacement (13E) and then the matched comparisons in 14, or must we repair a specific language boundary first? [12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) found a language-input gap; [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B) showed why correct shapes are insufficient. [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) now supplies a structured reference. These findings motivate the proposal; no 13D results or budget exist.
