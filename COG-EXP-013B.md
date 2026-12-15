@@ -1,5 +1,7 @@
 # Experiment 13B · Separate query slots at fixed capacity
 
+> **Later evidence (2026-12-15):** [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) establishes a structured baseline under a different training regime. [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) updates the next decision, not this study’s findings.
+
 COG-EXP-013B · COG-MS-002 · [Issue #92](https://github.com/AtA-Systems/trashpanda/issues/92) · [Motivation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012) · [Decision and capacity hypothesis](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
 
 [Frozen protocol](https://github.com/AtA-Systems/trashpanda-research/blob/ceb425abeca29dd91a67f2bb893de7b2c4bdd31c/docs/experiments/cognition-query-roles.md) · [Plan](https://github.com/AtA-Systems/trashpanda-research/blob/ceb425abeca29dd91a67f2bb893de7b2c4bdd31c/reports/cognition/query-roles/plan.json) · [Evidence and replay](https://github.com/AtA-Systems/trashpanda-research/tree/9e4ec2acc24e24c0e6d9a75a0d6a155b5d678755/reports/cognition/query-roles) · [Parameter inventory](https://github.com/AtA-Systems/trashpanda-research/blob/9e4ec2acc24e24c0e6d9a75a0d6a155b5d678755/reports/cognition/query-roles/parameters.json)

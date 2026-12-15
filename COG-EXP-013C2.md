@@ -1,5 +1,7 @@
 # Experiment 13C2 · Native input and output width
 
+> **Later evidence (2026-12-15):** [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) establishes a structured baseline under a different training regime. [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) updates the next decision, not this study’s findings.
+
 COG-EXP-013C2 · COG-MS-002 · [Issue #94](https://github.com/AtA-Systems/trashpanda/issues/94) · [Motivation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) · [Decision](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
 
 [Frozen protocol](https://github.com/AtA-Systems/trashpanda-research/blob/58a525cba25bb7f7ac9886028d98c99687664ea7/docs/experiments/cognition-interface-width.md) · [Plan](https://github.com/AtA-Systems/trashpanda-research/blob/58a525cba25bb7f7ac9886028d98c99687664ea7/reports/cognition/interface-width/plan.json) · [Predictions and replay](https://github.com/AtA-Systems/trashpanda-research/tree/7de1487985ff84965d727c1569ba926af8a60c77/reports/cognition/interface-width) · [Full results](https://github.com/AtA-Systems/trashpanda-research/blob/7de1487985ff84965d727c1569ba926af8a60c77/reports/cognition/interface-width/summary.json)

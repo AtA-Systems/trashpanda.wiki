@@ -8,6 +8,19 @@ The Wiki is the curated record. [Discussions](https://github.com/AtA-Systems/tra
 4. **Run and publish.** Keep code, evidence, deviations and reproducible commands together in `trashpanda-research`. Publish human-readable findings on the Wiki with links to the underlying data. Include null results and failures. Link to commit permalinks, not a moving branch. Do not publish credentials, private conversations or personal infrastructure.
 5. **Interpret and revisit.** Append a journal entry with the observation, limits and alternative explanations. In the same Wiki commit, update the question register and current roadmap. Reply to the issue with evidence and close only completed work. At every milestone transition revisit deferred questions: what changed, what still blocks them, and which ones now deserve a test?
 
+## Milestone decision required before commitment
+
+Before opening an implementation issue, tie each proposed experiment to an actual decision. If its result cannot change the milestone plan, put the question in the deferred register with a reason and a concrete revisit trigger. An unexpected finding is not an automatic scope change. At review, check the following six fields:
+
+- **Milestone:** programme and milestone ID, and the capability under test.
+- **Decision:** which next action changes depending on the result?
+- **Success:** what evidence would justify advancing?
+- **Failure:** what specific diagnostic would be warranted? Separate failure from an inconclusive result.
+- **Non-goals:** which adjacent questions are deferred, and until when?
+- **Exit condition:** when do we stop? Specify budget, validation, selection, recovery and what happens to any untouched test if the gate is missed.
+
+Preserve the original decision rule. A later extension or a separate evaluation needs its own dated authorization and limits. State which evidence was already visible and never relabel the original outcome. This policy applies prospectively; it does not change historical protocols.
+
 ## Keep the record navigable
 
 Use a stable programme prefix and identifiers such as `COG-RQ-006` (question), `COG-J-008` (entry), `COG-EXP-010D` (study) and `COG-MS-001` (milestone). Never recycle IDs. Link related records in both directions. A question may need many experiments; a study may address multiple questions.

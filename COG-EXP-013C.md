@@ -1,5 +1,7 @@
 # Experiment 13C · Core width versus training duration
 
+> **Later evidence (2026-12-15):** [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) establishes a structured baseline under a different training regime. [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) updates the next decision, not this study’s findings.
+
 COG-EXP-013C · COG-MS-002 · [Issue #93](https://github.com/AtA-Systems/trashpanda/issues/93) · [Motivation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) · [Decision and next hypothesis](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
 
 [Frozen protocol](https://github.com/AtA-Systems/trashpanda-research/blob/92575ef22b9b9d4a92932afce789e063784989c5/docs/experiments/cognition-core-capacity.md) · [Plan](https://github.com/AtA-Systems/trashpanda-research/blob/92575ef22b9b9d4a92932afce789e063784989c5/reports/cognition/core-capacity/plan.json) · [Predictions and replay](https://github.com/AtA-Systems/trashpanda-research/tree/e10bfb85bda8d6decde0d2cb4e3fa799fc0fc887/reports/cognition/core-capacity) · [Full diagnostics](https://github.com/AtA-Systems/trashpanda-research/blob/e10bfb85bda8d6decde0d2cb4e3fa799fc0fc887/reports/cognition/core-capacity/summary.json)

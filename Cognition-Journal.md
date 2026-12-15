@@ -21,5 +21,7 @@ The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reco
 | [013 · Is the core too small?](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) | Separating query roles, state readout, training duration and capacity. |
 | [014 · What can a wider interface actually change?](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-014) | What changed with core width and how to separate the two interface boundaries. |
 | [015 · More coordinates did not fix branching](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-015) | Why keep 256/256 provisionally and separate training duration from coverage. |
+| [016 · A useful control without a convergence claim](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) | What the 13B redo changes about capacity and readiness for language integration. |
+| [017 · Language interfaces for a frozen core](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-017) | 13D proposal: what must survive independent training before we test replacement? |
 
 [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
