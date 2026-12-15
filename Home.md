@@ -12,6 +12,8 @@ Start with a question, not a backlog. This Wiki records why the project took a d
 | See what is planned and why | [Cognition roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Milestones](https://github.com/AtA-Systems/trashpanda/milestones?state=all) |
 | Read findings and inspect measurements | [Experiment catalogue](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Experiments) · [Research repository](https://github.com/AtA-Systems/trashpanda-research) |
 
+**Milestone 2:** [13B redo · 13B2 results](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) · [What changed](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) · [13D proposal](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-017)
+
 ### Programmes
 
 **[Modular cognition](https://github.com/AtA-Systems/trashpanda/wiki/Cognition)** is the first research programme documented here. Research Milestone 1 is complete. The integrated language proof of concept is next.

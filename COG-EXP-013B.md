@@ -1,6 +1,8 @@
 # Experiment 13B · Separate query slots at fixed capacity
 
-> **Later evidence (2026-12-15):** [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) establishes a structured baseline under a different training regime. [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) updates the next decision, not this study’s findings.
+> **Looking for the 13B redo? [Read the 13B2 results and learning curves →](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2)**
+>
+> This page records the original 400-update experiment. The fresh-start redo reached 10,000 updates. The convergence rule was not met, but a separately authorized fixed-budget test found 98.18–99.74% paired accuracy on two-hop graphs. [Why this changes the next experiment](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016).
 
 COG-EXP-013B · COG-MS-002 · [Issue #92](https://github.com/AtA-Systems/trashpanda/issues/92) · [Motivation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-012) · [Decision and capacity hypothesis](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-013) · [Discussion #86](https://github.com/AtA-Systems/trashpanda/discussions/86)
 
