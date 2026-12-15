@@ -19,6 +19,8 @@ Three separately frozen [13B2](https://github.com/AtA-Systems/trashpanda/wiki/CO
 
 **Decision:** propose [13E](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013E), independent replacement on controlled language. Do not infer open-ended language understanding, interchangeability or readiness to scale. No follow-up compute authorized.
 
+**Subsequent scope decision ([Journal 021](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-021)):** [Experiment 14](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014) includes single swaps in M2. The full [13E](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013E) robustness study moves to M3.
+
 **Execution:** one T4, about 17 minutes of a separately approved four-hour ceiling, 12 fits, 36,000 updates, terminal test once, no repeats. All test bases were new even to historical training. Finite support means 497 of 512 one-hop edits appeared in historical training, never prior scoring. Reproduce the analysis from the [evidence](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/README.md). The [original draft](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D/197b504341106f204ee3af3009545f2299240cb5) below predates approval; the frozen protocol above governs.
 
 ---
