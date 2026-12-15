@@ -2,6 +2,8 @@
 
 **COG-MS-002 · Revised design v2 · 2026-12-15 UTC · Published for implementation planning. Not frozen, not run.** COG-RQ-013, 003, 002, 006 · [Journal 023](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-023) · [Discussion #99](https://github.com/AtA-Systems/trashpanda/discussions/99) · [Design v1](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014/ce3903d0385048ee2edd55d485249600cda3aed0) · [Roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
 
+**Preflight update:** [14A lookup support blocked · Journal 024](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-024). The v2 lookup isolation and quartet targets are incompatible. Review [#100](https://github.com/AtA-Systems/trashpanda/issues/100) before continuing. No pilot authorized.
+
 **Next session: [start with the handoff](#next-session-handoff).** This is a design, not an executable runner, a preregistration or compute approval. It supersedes v1 for planning. No 13D budget, model weights or test results carry into the comparison.
 
 **Decision for M2:** keep independent fitting as the reference for M3, carry a joint alternative forward, or first resolve a specific quality or resource gap. Report replacement separately. No universal economic verdict, deployment claim or automatic milestone transition.
