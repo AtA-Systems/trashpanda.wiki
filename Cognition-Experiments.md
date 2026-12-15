@@ -37,4 +37,4 @@ The [M1 prototype](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Res
 
 **COG-EXP-013B2 · Complete:** [Fresh-start 13B redo](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) — Inconclusive convergence study and separate fixed-budget evaluation · [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) · [#95](https://github.com/AtA-Systems/trashpanda/issues/95).
 
-**COG-EXP-013D · Proposed only:** [Frozen-core language integration](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) · [Discussion](https://github.com/AtA-Systems/trashpanda/discussions/96).
+**COG-EXP-013D · Familiar wording passed; alternate wording failed:** [Frozen-core language integration](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) · [Discussion](https://github.com/AtA-Systems/trashpanda/discussions/96).

@@ -7,7 +7,7 @@ reasoning core and independently trained decoders exchange latent tensors, so
 that we can replace, extend or scale one component without retraining the rest?
 What capabilities survive that separation, and what does it cost?
 
-[12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012), [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B), [13A](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A), [13B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B), [13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) and [13C2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2) are complete. [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) supplies a structured reference at a fixed budget, not convergence evidence. **Proposed next: [13D, independent language integration](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D).** [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) revises the earlier sequence. [Discussion](https://github.com/AtA-Systems/trashpanda/discussions/96).
+[12](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012), [12B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012B), [13A](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013A), [13B](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B), [13C](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C) and [13C2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013C2) are complete. [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) supplies a structured reference at a fixed budget, not convergence evidence. [13D](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) passed on familiar wording but failed to generalize to the alternate template. **Proposed next: 13E, independent replacement** ([Journal 019](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-019)). [Journal 016](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) revises the earlier sequence. [Discussion](https://github.com/AtA-Systems/trashpanda/discussions/96).
 The sequence below is a proposal, not a compute authorization or a release schedule.
 
 ## Milestones
@@ -25,13 +25,13 @@ are supporting studies. Their controlled results do not substitute for M2.
 
 | ID | Question | What would inform the next decision? |
 |---|---|---|
-| 13D · M2 · proposed | Can independently trained English and Spanish interfaces preserve a frozen core’s paired scores? | Compare nine paths on fresh matched worlds. Advance to swaps only after calibration, language fidelity and retention pass. [Proposal](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D). |
-| 13E · M2 · contingent | Can independently trained replacements work without changing their partners? | Verify unchanged partner hashes and generated answer retention before the comparison in 14. |
+| 13D · M2 · complete | Can independently trained English and Spanish interfaces preserve a frozen core’s paired scores? | Primary gates passed; reordered wording failed. [Results](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D). |
+| 13E · M2 · proposed | Can independently trained replacements work without changing their partners? | Verify unchanged partner hashes and generated answer retention before the comparison in 14. |
 | 14 · M2 | What changes relative to joint training and a monolithic transformer? | Same tasks and data; compare models with equivalent tool access. Separate parameter-matched and compute-matched comparisons. Account for intermediate supervision and all component training. |
 | 15 · M3 | Can a new language inherit existing capabilities? | Freeze the core. Withhold target-language task demonstrations from the new interfaces. Test transfer and original-language retention; compare incremental work with monolithic adaptation. |
 | 16 · M3 | Can individual components scale independently? | Vary one component at a time. Map effects on task quality, latency, memory, data needs and retraining scope. |
 
-**Deferred after 13B2:** 13C3’s duration/coverage comparison and 13C4’s recurrence mechanism are not prerequisites for language integration. Fold multi-task controls proposed for 13C5 into 13D. Reopen only if controls or length requirements block the milestone. [Register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions).
+**Deferred after 13B2:** 13C3’s duration/coverage comparison and 13C4’s recurrence mechanism are not prerequisites for language integration. 13D included the multi-task controls proposed for 13C5. Reopen only if controls or length requirements block the milestone. [Register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions).
 
 **Deferred, not rejected:** 10E (learning when and how far to deliberate).
 Revisit if the integrated comparison identifies computation control as a limiting

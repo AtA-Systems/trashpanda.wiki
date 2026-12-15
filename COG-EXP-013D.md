@@ -1,5 +1,30 @@
 # 13D · Can independently trained language interfaces preserve a frozen core’s capabilities?
 
+**Completed 2026-12-15 UTC. Yes on familiar wording, no on the alternate wording.** COG-MS-002 · COG-RQ-002, 003, 006 · [Journal 019](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-019)
+
+[M2 issue #97](https://github.com/AtA-Systems/trashpanda/issues/97) · [Frozen protocol](https://github.com/AtA-Systems/trashpanda-research/blob/79619a2e654c1f583ffd21843974a356fcb21bc4/docs/experiments/cognition-d13.md) · [Report and replay](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/README.md) · [Discussion #96](https://github.com/AtA-Systems/trashpanda/discussions/96)
+
+Three separately frozen [13B2](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) systems each received independently trained English and Spanish encoders and decoders. No joint training. Paired accuracy requires **both questions on the same world** correct. Each cell below is the mean over three seeds, 256 new base worlds per task. Percent, familiar Template 0:
+
+| Task | Structured → original | EN → EN | EN → ES | ES → EN | ES → ES |
+|---|---:|---:|---:|---:|---:|
+| Lookup | 100 | 100 | 100 | 100 | 100 |
+| One hop | 100 | 100 | 100 | 100 | 100 |
+| Two hops, early | 99.48 | 98.57 | 98.44 | 99.35 | 99.48 |
+| Two hops, late | 99.48 | 97.79 | 97.66 | 99.35 | 99.48 |
+
+**All primary conditions passed.** The largest paired loss was 1.82 percentage points (late EN → ES, descriptive 95% interval 0.82–2.82; limit 5). The largest cross-language penalty was 0.13 points (limit 2). All six decoders scored 16/16 on ideal answers. Fresh output form was 100% correct on Template 0. Frozen identities were unchanged. One individual seed lost 5.47 points on late EN → ES; the rule used seed means, not a guarantee for each fit. [Nine paths, interventions, seed spread and paired differences](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/matrix.md).
+
+**Secondary finding.** On those same worlds with Template 1, composed paired accuracy fell to **0–5.34%**. The rendering changes clause order and drops the initial task noun. No unknown tokens were involved. Spanish lookup still had perfect masks, but the original decoder answered both questions correctly only 2.08% of the time. [Input slot diagnostics](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/masks.md) point to a wording-sensitive encoder, not just missing slots. This was not a gate.
+
+**Decision:** propose 13E, independent replacement on controlled language. Do not infer open-ended language understanding, interchangeability or readiness to scale. No follow-up compute authorized.
+
+**Execution:** one T4, about 17 minutes of a separately approved four-hour ceiling, 12 fits, 36,000 updates, terminal test once, no repeats. All test bases were new even to historical training. Finite support means 497 of 512 one-hop edits appeared in historical training, never prior scoring. Reproduce the analysis from the [evidence](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/README.md). The [original draft](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D/197b504341106f204ee3af3009545f2299240cb5) below predates approval; the frozen protocol above governs.
+
+---
+
+## Archived proposal (not current instructions)
+
 **Revised proposal v2 · 2026-12-15 UTC · Not frozen, not run.** COG-MS-002 · COG-RQ-002, 003, 006 · [Initial proposal](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-017) · [Revision rationale](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-018) · [Discussion #96](https://github.com/AtA-Systems/trashpanda/discussions/96) · [Roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap)
 
 **Decision:** advance to a replacement study (13E) before matched comparisons (14), or identify which language boundary needs repair. The test is controlled multilingual integration, not open-ended translation. A pass does not itself establish interchangeability.

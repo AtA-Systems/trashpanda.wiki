@@ -24,5 +24,6 @@ The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reco
 | [016 · A useful control without a convergence claim](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-016) | What the 13B redo changes about capacity and readiness for language integration. |
 | [017 · Language interfaces for a frozen core](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-017) | 13D proposal: what must survive independent training before we test replacement? |
 | [018 · Integration versus wording generalization](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-018) | [Revised 13D design](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D): banked targets, independent decoder calibration and a fixed-budget endpoint. |
+| [019 · Familiar grammar is not wording transfer](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-019) | [13D](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) passed its integration gates but failed on reordered text. Why propose replacement next? |
 
 [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
