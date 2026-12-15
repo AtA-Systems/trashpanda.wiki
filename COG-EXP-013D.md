@@ -17,7 +17,7 @@ Three separately frozen [13B2](https://github.com/AtA-Systems/trashpanda/wiki/CO
 
 **Secondary finding.** On those same worlds with Template 1, composed paired accuracy fell to **0–5.34%**. The rendering changes clause order and drops the initial task noun. No unknown tokens were involved. Spanish lookup still had perfect masks, but the original decoder answered both questions correctly only 2.08% of the time. [Input slot diagnostics](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/masks.md) point to a wording-sensitive encoder, not just missing slots. This was not a gate.
 
-**Decision:** propose 13E, independent replacement on controlled language. Do not infer open-ended language understanding, interchangeability or readiness to scale. No follow-up compute authorized.
+**Decision:** propose [13E](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013E), independent replacement on controlled language. Do not infer open-ended language understanding, interchangeability or readiness to scale. No follow-up compute authorized.
 
 **Execution:** one T4, about 17 minutes of a separately approved four-hour ceiling, 12 fits, 36,000 updates, terminal test once, no repeats. All test bases were new even to historical training. Finite support means 497 of 512 one-hop edits appeared in historical training, never prior scoring. Reproduce the analysis from the [evidence](https://github.com/AtA-Systems/trashpanda-research/blob/34f889048337d691efb065b554318e4ac76fcdd6/reports/cognition/d13/README.md). The [original draft](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D/197b504341106f204ee3af3009545f2299240cb5) below predates approval; the frozen protocol above governs.
 
