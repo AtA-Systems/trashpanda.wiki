@@ -6,7 +6,7 @@
 
 | ID | Question | Evidence and next test |
 |---|---|---|
-| COG-RQ-013 | How do separate training, joint training and a monolithic model compare on generated multi-task answers? | The [original comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) mixed tasks and memory access. [Experiment 14](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014) v2 adds a supervised monolith to the answer-only controls. [14A-P1 synthetic pilot passed · Journal 026](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-026). Test paired and all-four non-inferiority at matched compute and report matched exposure separately. [Journal 023](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-023). [Journal 022](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-022). |
+| COG-RQ-013 | How do separate training, joint training and a monolithic model compare on generated multi-task answers? | The [original comparison](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-002) mixed tasks and memory access. [Experiment 14](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-014) v2 adds a supervised monolith to the answer-only controls. [14A-P2 batch scaling · Journal 027](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-027). Test paired and all-four non-inferiority at matched compute and report matched exposure separately. [Journal 023](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-023). [Journal 022](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-022). |
 
 ## Partially answered
 

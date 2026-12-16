@@ -32,5 +32,6 @@ The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reco
 | [024 · Lookup runs out of compatible edits](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-024) | The 14A offline audit bounds disjoint lookup quartets at 106 of 384 required. |
 | [025 · Lookup bases and edit exposure](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-025) | All 384 lookup bases remain unseen. Almost every quartet includes a previously trained edit. |
 | [026 · Budget for generated validation answers](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-026) | T4 synthetic profiling passed. Update time alone cannot set the full budget. |
+| [027 · Batch scaling and validation cost](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-027) | P2 found large throughput gains before training batch 128. Quality remains untested. |
 
 [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
