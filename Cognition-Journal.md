@@ -34,5 +34,6 @@ The first eight entries were recorded **2026-12-14 UTC**. Entries 001–007 reco
 | [026 · Budget for generated validation answers](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-026) | T4 synthetic profiling passed. Update time alone cannot set the full budget. |
 | [027 · Batch scaling and validation cost](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-027) | P2 found large throughput gains before training batch 128. Quality remains untested. |
 | [028 · Reuse inference work](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-028) | P3 validated faster synthetic generation and off-device restart. Batch screen in progress. |
+| [029 · Calibration and seed variation](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-029) | Batch 64 selected; 30 trials complete. Confirmation awaits precision and budget review. |
 
 [Question register](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [V1 epic #69 (closed)](https://github.com/AtA-Systems/trashpanda/issues/69) · [Evidence index](https://github.com/AtA-Systems/trashpanda-research/blob/eb7ffa5c9b31063518f3450f521741f605ad8fd7/reports/cognition/README.md)
