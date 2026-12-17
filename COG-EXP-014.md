@@ -6,6 +6,8 @@
 
 **Execution update:** [Confirmation protocol locked · Journal 030](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-030). [Journal 031](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-031): both comparisons inconclusive; C engineering gates passed, P and D failed.
 
+**Final review:** [MS2 results](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-002-Results) · [Journal 032](https://github.com/AtA-Systems/trashpanda/wiki/COG-J-032) · [14E–H](https://github.com/AtA-Systems/trashpanda-research/blob/294ea57bf02eac8c28ed1210bcb13bc440013d0d/reports/cognition/ms2/README.md). The original study verdicts stand. The following planning notes are historical.
+
 **Next session: [start with the handoff](#next-session-handoff).** This is a design, not an executable runner, a preregistration or compute approval. It supersedes v1 for planning. No 13D budget, model weights or test results carry into the comparison.
 
 **Decision for M2:** keep independent fitting as the reference for M3, carry a joint alternative forward, or first resolve a specific quality or resource gap. Report replacement separately. No universal economic verdict, deployment claim or automatic milestone transition.
